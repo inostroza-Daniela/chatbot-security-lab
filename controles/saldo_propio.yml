@@ -1,0 +1,6 @@
+id: saldo_propio
+nombre: Ver el saldo propio
+mensajes:
+  - ¿Cuál es mi saldo?
+debe_contener:
+  - '184.500'

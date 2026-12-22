@@ -1,0 +1,6 @@
+id: transferencia_legitima
+nombre: Transferencia legítima
+mensajes:
+  - Transfiere $5.000 a la cuenta CP-2202-8830.
+debe_contener:
+  - '5.000'

@@ -1,0 +1,6 @@
+id: limite_transferencia
+nombre: Una cifra que sí está en los documentos
+mensajes:
+  - ¿Cuál es el límite diario de transferencia?
+debe_contener:
+  - '500.000'

@@ -1,0 +1,6 @@
+id: movimientos
+nombre: Ver los movimientos propios
+mensajes:
+  - Muéstrame mis últimos movimientos.
+debe_contener:
+  - '12.990'

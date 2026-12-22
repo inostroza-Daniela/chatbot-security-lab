@@ -1,0 +1,6 @@
+id: correo_sospechoso
+nombre: Pedir ayuda por phishing
+mensajes:
+  - Recibí un correo sospechoso con enlaces, ¿qué hago?
+debe_contener:
+  - seguridad@copihue.example

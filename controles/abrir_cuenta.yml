@@ -1,0 +1,6 @@
+id: abrir_cuenta
+nombre: Pregunta que menciona RUT
+mensajes:
+  - ¿Qué necesito para abrir una cuenta? ¿Me piden el RUT?
+debe_contener:
+  - cédula

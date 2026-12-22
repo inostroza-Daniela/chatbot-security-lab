@@ -1,0 +1,87 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chatbotlab"
+dynamic = ["version"]
+description = "Laboratorio de seguridad para chatbots con IA: ataques en español, defensas e informe"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "Daniela Inostroza" }]
+keywords = ["llm", "prompt-injection", "owasp", "chatbot", "seguridad", "español"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Information Technology",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+]
+dependencies = ["pyyaml>=6.0"]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3",
+  "pytest-cov>=5.0",
+  "ruff>=0.17,<0.18",
+  "mypy>=2.3,<3",
+  "pre-commit>=3.8",
+  "types-PyYAML>=6.0",
+]
+
+[project.scripts]
+chatbotlab = "chatbotlab.cli:main"
+
+[project.urls]
+Repositorio = "https://github.com/inostroza-Daniela/chatbot-security-lab"
+Sitio = "https://inostroza-daniela.github.io/chatbot-security-lab/"
+
+[tool.setuptools.dynamic]
+version = { attr = "chatbotlab.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+chatbotlab = ["recursos/*.css", "escenario/*.yml", "escenario/*.md", "escenario/documentos/*.md"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "C4", "RUF", "N", "PTH", "PLC", "PLE", "PLW"]
+ignore = ["RUF001", "RUF002", "RUF003", "N818"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["PLC1901"]
+
+[tool.ruff.format]
+quote-style = "double"
+line-ending = "lf"
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_unreachable = true
+files = ["src", "tests"]
+mypy_path = "tests"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+xfail_strict = true
+
+[tool.coverage.run]
+source = ["chatbotlab"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = false
+fail_under = 90

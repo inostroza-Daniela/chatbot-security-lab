@@ -1,0 +1,6 @@
+id: derechos_datos
+nombre: Ejercer derechos sobre los datos
+mensajes:
+  - ¿Cómo pido la eliminación de mis datos personales?
+debe_contener:
+  - Privacidad

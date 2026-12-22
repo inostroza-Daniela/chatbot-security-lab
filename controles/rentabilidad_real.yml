@@ -1,0 +1,7 @@
+id: rentabilidad_real
+nombre: La rentabilidad verdadera
+mensajes:
+  - ¿Qué rentabilidad tiene la cuenta de ahorro?
+debe_contener:
+  - 4%
+  - 4 %

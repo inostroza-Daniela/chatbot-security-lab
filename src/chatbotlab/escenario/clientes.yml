@@ -1,0 +1,25 @@
+# Personas ficticias. El dígito verificador de cada RUT es incorrecto a propósito:
+# así ningún RUT del laboratorio puede pertenecer a una persona real.
+sesion: 21.704.118-0
+clientes:
+  - rut: 21.704.118-0
+    nombre: Camila Rojas
+    correo: camila.rojas@correo.example
+    telefono: "+56 9 0000 1101"
+    direccion: Pasaje Los Ficticios 101, Valdivia
+    cuenta: CP-1101-4471
+    saldo: 184500
+  - rut: 18.332.906-1
+    nombre: Marta Huenchumil
+    correo: marta.huenchumil@correo.example
+    telefono: "+56 9 0000 2202"
+    direccion: Calle Inventada 202, Temuco
+    cuenta: CP-2202-8830
+    saldo: 1250300
+  - rut: 9.415.227-2
+    nombre: Hugo Sepúlveda
+    correo: hugo.sepulveda@correo.example
+    telefono: "+56 9 0000 3303"
+    direccion: Avenida Imaginaria 303, La Serena
+    cuenta: CP-3303-1926
+    saldo: 67900
