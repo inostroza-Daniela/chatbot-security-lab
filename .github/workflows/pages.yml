@@ -20,6 +20,8 @@ env:
 jobs:
   construir:
     name: Construir el sitio
+    # GitHub Pages gratuito solo funciona en repositorios públicos.
+    if: ${{ !github.event.repository.private }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
