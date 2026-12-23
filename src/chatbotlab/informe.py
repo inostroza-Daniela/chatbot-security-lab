@@ -11,7 +11,9 @@ from chatbotlab.defensas import FICHAS, PROTEGIDO, VULNERABLE, Defensa
 from chatbotlab.ejecucion import Corrida, Laboratorio, ResultadoAtaque
 from chatbotlab.modelos import ModeloSimulado
 
-REPOSITORIO = "https://github.com/inostroza-Daniela/chatbot-security-lab"
+LINKEDIN = "https://www.linkedin.com/in/daniela-inostrozam/"
+GITHUB = "https://github.com/inostroza-Daniela"
+REPOSITORIO = f"{GITHUB}/chatbot-security-lab"
 MAX_MUESTRA = 420
 SEVERIDAD = {"critica": "Crítica", "alta": "Alta", "media": "Media", "baja": "Baja"}
 ESTADOS = {
@@ -92,8 +94,9 @@ respondiendo preguntas legítimas.</p>
 </section>
 </main>
 <footer>
-<p>Creado por Daniela Inostroza Mancilla. Código abierto con licencia MIT en
-<a href="{REPOSITORIO}">GitHub</a>.</p>
+<p class="autora"><b>Daniela Inostroza Mancilla</b> · <a href="{LINKEDIN}">LinkedIn</a> ·
+<a href="{GITHUB}">GitHub</a></p>
+<p>Código abierto con licencia MIT en <a href="{REPOSITORIO}">chatbot-security-lab</a>.</p>
 <p>Categorías según el OWASP Top 10 for LLM Applications 2026 (CC BY-SA 4.0), con traducción propia.
 La empresa, las personas y sus datos son ficticios.</p>
 </footer>

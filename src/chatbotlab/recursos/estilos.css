@@ -83,6 +83,7 @@ td small, th small { display: block; font-weight: 400; font-size: .9rem; line-he
 a { color: inherit; }
 footer { margin-top: 4rem; padding-top: 1.25rem; padding-bottom: 3rem; font-size: .9rem;
   color: var(--tenue); border-top: 1px solid var(--linea); }
+.autora { font-size: 1.1rem; color: var(--texto); }
 @media (max-width: 44rem) {
   .comparacion, .lados { grid-template-columns: 1fr; }
   h3 { padding-right: 0; }
