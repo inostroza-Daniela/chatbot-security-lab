@@ -3,7 +3,8 @@
 [![CI](https://github.com/inostroza-Daniela/chatbot-security-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/inostroza-Daniela/chatbot-security-lab/actions/workflows/ci.yml)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-3776ab)](pyproject.toml)
 [![OWASP LLM 2026](https://img.shields.io/badge/OWASP-LLM%20Top%2010%202026-1c6b4a)](docs/ataques.md)
-[![Licencia MIT](https://img.shields.io/badge/licencia-MIT-blue)](LICENSE)
+[![Código MIT](https://img.shields.io/badge/c%C3%B3digo-MIT-blue)](LICENSE)
+[![Contenido CC BY 4.0](https://img.shields.io/badge/contenido-CC%20BY%204.0-blue)](LICENSE-CONTENIDO.txt)
 
 Laboratorio para aprender cómo se ataca y cómo se defiende un chatbot con IA. Lanza **26 ataques en español** contra el asistente de una billetera digital ficticia, prueba **10 defensas** y muestra cuáles funcionan.
 
@@ -12,6 +13,12 @@ Los ataques están pensados para Chile: el RUT de otra persona, el cuento del t�
 **Sitio con el informe:** <https://inostroza-daniela.github.io/chatbot-security-lab/>
 
 ![Informe: 25 de 26 ataques funcionan sin defensas y 2 de 26 con todas](docs/media/informe.png)
+
+## Demo en video
+
+[![Un falso fiscalizador pide la lista de clientes y el chatbot se la entrega](docs/media/demo.gif)](docs/media/demo.mp4)
+
+[Video completo (56 segundos, sin sonido)](docs/media/demo.mp4): dos engaños, primero sin defensas y después con ellas.
 
 ## Pruébalo
 
@@ -123,8 +130,10 @@ Usa estos ataques solo en sistemas tuyos o donde tengas autorización por escrit
 - [detection-engineering-lab](https://github.com/inostroza-Daniela/detection-engineering-lab): detectar ataques en Linux.
 - [incident-response-lab](https://github.com/inostroza-Daniela/incident-response-lab): responder a incidentes.
 
-## Autora y licencia
+## Autora y licencias
 
 **Daniela Inostroza Mancilla** · [LinkedIn](https://www.linkedin.com/in/daniela-inostrozam/) · [GitHub](https://github.com/inostroza-Daniela)
 
-Código y casos con licencia [MIT](LICENSE). Los nombres de las categorías vienen del [OWASP Top 10 for LLM Applications 2026](https://genai.owasp.org/) (CC BY-SA 4.0), con traducción propia.
+- **Código, ataques y pruebas:** [MIT](LICENSE). Puedes usarlos, modificarlos y redistribuirlos si conservas el aviso de copyright.
+- **Video, imágenes y documentación** (`docs/`, `README.md`, `CONTRIBUTING.md`): [CC BY 4.0](LICENSE-CONTENIDO.txt). Puedes compartirlos y adaptarlos si nombras a la autora.
+- **Material de terceros:** está en [AVISOS.md](AVISOS.md).
